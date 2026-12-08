@@ -1,0 +1,4 @@
+Model,Val_MAE,Val_MSE,Val_RMSE,Val_R2_Score,MAE,MSE,RMSE,R2_Score,Selected_Best
+Linear Regression,3.6504,25.1639,5.0074,0.9078,3.0307,18.027,4.2458,0.9091,False
+Decision Tree Regressor,3.3634,20.5991,4.4887,0.9231,3.4005,22.5833,4.7522,0.8861,False
+Random Forest Regressor,2.9633,15.4244,3.863,0.9423,2.7001,14.0146,3.7436,0.9293,True
